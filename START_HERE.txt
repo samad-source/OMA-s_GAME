@@ -1,0 +1,1 @@
+OMA'S GAME — REACT FRONTEND\n\n1. Install Node.js 20 LTS or newer.\n2. Open this extracted folder in VS Code.\n3. Run: npm install\n4. Run: npm run dev\n5. Open http://localhost:5173 (or the URL printed by Vite).\n\nRead README.md for project details. Keep public/assets/oma-intro.mp4 in place.\n
