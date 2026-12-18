@@ -1,1 +1,13 @@
-OMA'S GAME — REACT FRONTEND\n\n1. Install Node.js 20 LTS or newer.\n2. Open this extracted folder in VS Code.\n3. Run: npm install\n4. Run: npm run dev\n5. Open http://localhost:5173 (or the URL printed by Vite).\n\nRead README.md for project details. Keep public/assets/oma-intro.mp4 in place.\n
+OMA'S GAME 2.0 — START HERE
+
+1. Extract this ZIP.
+2. Open the extracted folder in VS Code.
+3. Run: npm install
+4. Copy .env.example to .env.local
+5. Add your Supabase URL and publishable/anon key to .env.local.
+6. Run: npm run dev
+7. Open: http://localhost:5173
+
+This is a React frontend connected to Supabase Auth and the expected Supabase database schema.
+It does not include the FastAPI backend or actual machine-learning/video analysis.
+Read README.md before connecting real player data.
